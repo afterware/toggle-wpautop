@@ -1,18 +1,19 @@
 === Toggle wpautop ===
+Requires PHP: 8.3.28
 Contributors: linchpin_agency, aware, desrosj
 Tags: wpautop, formatting, post content, excerpt, editor, custom post types, filters, add_filter
-Requires at least: 3.0
-Tested up to: 5.7
-Stable tag: 1.3.0
+Requires at least: 6.8.3
+Tested up to: 7.1.5
+Stable tag: 1.3.0.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
 Easily disable the default wpautop filter on a post by post basis.
 
-![Linchpin](https://github.com/linchpin/brand-assets/blob/master/github-opensource-banner.png)
-
 
 == Description ==
+
+Afterware updated this readme on 2026-11-17. This is an independent Afterware-maintained fork. It is not endorsed by or affiliated with the original author.
 
 **Note: This plugin does not support the block editor but should continue to work without issue when using it with custom post types and the [Classic Editor Plugin](https://wordpress.org/plugins/classic-editor/).**
 
@@ -39,11 +40,6 @@ Right now, no. wpautop is a great filter, and in most cases you should not need 
 = Can I set wpautop to default to "off" for new posts.
 
 Yes.
-
-== Screenshots ==
-
-1. The disable wpautop checkbox on post edit screens.
-2. Settings->Writing page with plugin settings.
 
 == Changelog ==
 

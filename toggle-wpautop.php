@@ -1,11 +1,13 @@
 <?php // phpcs:ignore WordPress.Files.FileName.InvalidClassFileName
 /**
- * Plugin Name: Toggle wpautop
- * Plugin URI: http://wordpress.org/plugins/toggle-wpautop
+ * Plugin Name: Toggle wpautop (Afterware maintained)
+ * Plugin URI: https://afterware.io/plugins/toggle-wpautop
  * Description: Allows the disabling of wpautop filter on a Post by Post basis. Toggle can also be enabled on a Post Type by Post Type basis or globally
- * Version: 1.3.0
- * Requires at least: 3.0
- * Requires PHP: 5.6
+ * Version: 1.3.0.1
+ * Afterware Changes: Modified by Afterware on 2026-11-17.
+ * Update URI: https://updates.afterware.io/toggle-wpautop
+ * Requires at least: 6.8.3
+ * Requires PHP: 8.3.28
  * Author: Linchpin & Jonathan Desrosiers
  * Author URI: http://shop.linchpin.com/plugins/toggle-wpautop?utm_source=toggle-wpautop&utm_medium=plugin-admin-page&utm_campaign=wp-plugin
  * License: GPL v2 or later

@@ -32,4 +32,3 @@ Also adds a 'wpautop', or 'no-wpautop' class to the post_class filter to help wi
 1. The disable wpautop checkbox on post edit screens.
 2. Settings->Writing page with plugin settings.
 
-![Linchpin](https://github.com/linchpin/brand-assets/blob/master/github-opensource-banner.png?raw=true)
